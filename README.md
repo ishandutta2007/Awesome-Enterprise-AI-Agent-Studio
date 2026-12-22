@@ -1,12 +1,30 @@
-# Awesome-Enterprise-AI-Agent-Studio
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Enterprise AI Agent Studio Banner" width="100%" />
+</p>
 
-Top Enterprise AI Agent Studio (Opensource) 🌟 Star if you like it! 🌟
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-AI-Agent-Studio/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-AI-Agent-Studio?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-A curated list of top Enterprise AI Agent Studios, orchestration platforms, and their open-source equivalents for building, evaluating, governing, and deploying production AI agents.
+# 🤖 Awesome Enterprise AI Agent Studio
+
+> **Top Enterprise AI Agent Studios, Multi-Agent Orchestration Platforms, and Open-Source Frameworks** 🌟 *Star if you like it!* 🌟
+
+A comprehensive, SEO-friendly directory of **Enterprise AI Agent Studios**, **Agentic AI platforms**, **LLMOps observability tools**, and **open-source multi-agent frameworks** for building, evaluating, governing, and deploying production-ready autonomous AI agents.
 
 ---
 
-## SaaS / Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global **Enterprise AI Agent & Agentic AI** market is estimated at **$5B–$8B+ in 2025–2026** and is projected to grow at **40%+ CAGR** toward **$45B–$50B+ by 2030**, driven by enterprises moving from simple chatbots to autonomous, tool-using workflows.  
+The sector is **moderately fragmented** rather than winner-take-all: hyperscalers and enterprise incumbents (Salesforce, Databricks, Palantir) dominate deeply integrated, regulated enterprise data environments, while agile open-core startups (Dify, LangChain/LangGraph, CrewAI, n8n) capture rapid developer adoption and custom multi-model orchestration.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
 
 *Sorted descending by company size (valuation / annual revenue).*
 
@@ -25,19 +43,44 @@ A curated list of top Enterprise AI Agent Studios, orchestration platforms, and 
 
 ---
 
-## Open-Source Platforms & Frameworks
+## 🛠️ Open-Source Platforms & Frameworks
 
-*Self-hostable, open-source alternatives for building and running enterprise AI agents.*
+*Self-hostable, open-source alternatives for building, orchestrating, and observing enterprise AI agents—sorted descending by GitHub stars.*
 
-| Project | License | Category | Key Features |
-| :--- | :--- | :--- | :--- |
-| **[Dify](https://github.com/langgenius/dify)** | Apache-2.0 (with commercial terms) | Visual Agent & LLMOps Studio | Full-featured visual workflow builder, RAG pipeline, agentic tool calling, model management, and observability. |
-| **[Flowise](https://github.com/FlowiseAI/Flowise)** | Apache-2.0 | Low-Code Visual Builder | Drag-and-drop UI to build customized LLM orchestration flows, chatbots, and multi-agent systems. |
-| **[LangGraph](https://github.com/langchain-ai/langgraph)** | MIT | Agent Orchestration Framework | Low-level, stateful, cyclic graph-based framework for building reliable, controllable multi-agent workflows in Python & JS. |
-| **[CrewAI](https://github.com/crewAIInc/crewAI)** | MIT | Multi-Agent Framework | Role-playing autonomous AI agent framework designed for collaborative multi-agent task execution. |
-| **[AutoGen / AG2](https://github.com/microsoft/autogen)** | MIT / Apache-2.0 | Multi-Agent Conversation Framework | Microsoft-originated framework for building multi-agent systems that converse with each other and humans to solve tasks. |
-| **[LlamaIndex / LlamaAgents](https://github.com/run-llama/llama_index)** | MIT | Data & Agent Framework | Industry-standard framework for connecting LLMs to enterprise data (RAG) with event-driven agent workflows. |
-| **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)** | MIT | Enterprise AI SDK | Microsoft's lightweight, enterprise-ready SDK (C#, Python, Java) for integrating LLMs and agentic plugins into existing apps. |
-| **[Haystack](https://github.com/deepset-ai/haystack)** | Apache-2.0 | AI Orchestration & RAG | End-to-end NLP/LLM framework for building production-ready RAG pipelines, search systems, and tool-using agents. |
-| **[OpenHands (formerly OpenDevin)](https://github.com/All-Hands-AI/OpenHands)** | MIT | Autonomous Coding & Task Agents | Open-source platform for AI software engineers and autonomous agents that can write code, run commands, and browse. |
-| **[Langfuse](https://github.com/langfuse/langfuse)** | MIT | LLM Observability & Evals | Open-source LLM engineering platform for tracing, prompt management, metrics, and agent evaluation. |
+| Project | Stars | License | Category | Key Features |
+| :--- | :--- | :--- | :--- | :--- |
+| **[n8n](https://github.com/n8n-io/n8n)** | [![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) | Fair-Code (Sustainable Use) | Workflow & AI Agent Automation | 400+ integrations, native AI agent nodes, LangChain support, self-hostable visual automation. |
+| **[Dify](https://github.com/langgenius/dify)** | [![Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers) | Apache-2.0 | Visual Agent & LLMOps Studio | Full-featured visual workflow builder, RAG pipeline, agentic tool calling, model management, and observability. |
+| **[Langflow](https://github.com/langflow-ai/langflow)** | [![Stars](https://img.shields.io/github/stars/langflow-ai/langflow?style=social&color=white)](https://github.com/langflow-ai/langflow/stargazers) | MIT | Visual AI Agent Builder | Drag-and-drop Python-based UI for prototyping and deploying multi-agent and RAG workflows. |
+| **[MetaGPT](https://github.com/geekan/MetaGPT)** | [![Stars](https://img.shields.io/github/stars/geekan/MetaGPT?style=social&color=white)](https://github.com/geekan/MetaGPT/stargazers) | MIT | Multi-Agent Software Framework | Assigns different roles (PM, Architect, Engineer) to GPTs to form a collaborative software company. |
+| **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** | [![Stars](https://img.shields.io/github/stars/All-Hands-AI/OpenHands?style=social&color=white)](https://github.com/All-Hands-AI/OpenHands/stargazers) | MIT | Autonomous Coding & Task Agents | Open-source platform for AI software engineers and autonomous agents that write code, run commands, and browse. |
+| **[AutoGen / AG2](https://github.com/microsoft/autogen)** | [![Stars](https://img.shields.io/github/stars/microsoft/autogen?style=social&color=white)](https://github.com/microsoft/autogen/stargazers) | MIT / Apache-2.0 | Multi-Agent Conversation Framework | Microsoft-originated framework for building multi-agent systems that converse with each other and humans. |
+| **[LlamaIndex](https://github.com/run-llama/llama_index)** | [![Stars](https://img.shields.io/github/stars/run-llama/llama_index?style=social&color=white)](https://github.com/run-llama/llama_index/stargazers) | MIT | Data & Agent Framework | Industry-standard framework for connecting LLMs to enterprise data (RAG) with event-driven agent workflows. |
+| **[Flowise](https://github.com/FlowiseAI/Flowise)** | [![Stars](https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social&color=white)](https://github.com/FlowiseAI/Flowise/stargazers) | Apache-2.0 | Low-Code Visual Builder | Drag-and-drop UI to build customized LLM orchestration flows, chatbots, and multi-agent systems. |
+| **[CrewAI](https://github.com/crewAIInc/crewAI)** | [![Stars](https://img.shields.io/github/stars/crewAIInc/crewAI?style=social&color=white)](https://github.com/crewAIInc/crewAI/stargazers) | MIT | Multi-Agent Framework | Role-playing autonomous AI agent framework designed for collaborative multi-agent task execution. |
+| **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)** | [![Stars](https://img.shields.io/github/stars/microsoft/semantic-kernel?style=social&color=white)](https://github.com/microsoft/semantic-kernel/stargazers) | MIT | Enterprise AI SDK | Microsoft's lightweight, enterprise-ready SDK (C#, Python, Java) for integrating LLMs and agentic plugins. |
+| **[Haystack](https://github.com/deepset-ai/haystack)** | [![Stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=social&color=white)](https://github.com/deepset-ai/haystack/stargazers) | Apache-2.0 | AI Orchestration & RAG | End-to-end NLP/LLM framework for building production-ready RAG pipelines, search systems, and tool-using agents. |
+| **[Agno (formerly Phidata)](https://github.com/agno-agi/agno)** | [![Stars](https://img.shields.io/github/stars/agno-agi/agno?style=social&color=white)](https://github.com/agno-agi/agno/stargazers) | MPL-2.0 | Lightweight Agent Framework | Fast, lightweight Python framework for building multimodal agents with memory, knowledge, and tools. |
+| **[Letta (formerly MemGPT)](https://github.com/letta-ai/letta)** | [![Stars](https://img.shields.io/github/stars/letta-ai/letta?style=social&color=white)](https://github.com/letta-ai/letta/stargazers) | Apache-2.0 | Stateful Memory Agents | Framework for building stateful LLM agents with long-term memory and self-editing context. |
+| **[LangGraph](https://github.com/langchain-ai/langgraph)** | [![Stars](https://img.shields.io/github/stars/langchain-ai/langgraph?style=social&color=white)](https://github.com/langchain-ai/langgraph/stargazers) | MIT | Agent Orchestration Framework | Low-level, stateful, cyclic graph-based framework for building reliable, controllable multi-agent workflows. |
+| **[Langfuse](https://github.com/langfuse/langfuse)** | [![Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers) | MIT | LLM Observability & Evals | Open-source LLM engineering platform for tracing, prompt management, metrics, and agent evaluation. |
+| **[Mastra](https://github.com/mastra-ai/mastra)** | [![Stars](https://img.shields.io/github/stars/mastra-ai/mastra?style=social&color=white)](https://github.com/mastra-ai/mastra/stargazers) | Apache-2.0 | TypeScript Agent Framework | Modern TypeScript framework for building AI agents, workflows, RAG, and evals. |
+| **[PydanticAI](https://github.com/pydantic/pydantic-ai)** | [![Stars](https://img.shields.io/github/stars/pydantic/pydantic-ai?style=social&color=white)](https://github.com/pydantic/pydantic-ai/stargazers) | MIT | Type-Safe Python Agent Framework | Production-grade, type-safe Python agent framework built by the Pydantic team. |
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-AI-Agent-Studio&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-AI-Agent-Studio&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise AI Agent Studio**! 🙏  
+If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new open-source or enterprise platforms
+- 📢 **Sharing** it with your team and community
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**

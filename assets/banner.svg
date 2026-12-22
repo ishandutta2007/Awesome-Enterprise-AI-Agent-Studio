@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="50%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.6" opacity="0.25">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+  </g>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="150" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="150;120;150" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="150" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="150;180;150" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Agentic Node Connections (Background) -->
+  <g stroke="#818cf8" stroke-width="1.5" opacity="0.35" fill="none">
+    <path d="M 80 230 Q 150 180 210 210 T 340 240">
+      <animate attributeName="stroke-dasharray" values="0,300;300,0" dur="6s" repeatCount="indefinite" />
+    </path>
+    <path d="M 860 60 Q 940 110 1020 70 T 1130 90">
+      <animate attributeName="stroke-dasharray" values="0,300;300,0" dur="7s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="135" font-size="44" font-weight="800" fill="url(#textGrad)" letter-spacing="-0.5">
+      Enterprise AI Agent Studios
+    </text>
+    <text x="600" y="182" font-size="20" font-weight="500" fill="#cbd5e1" letter-spacing="0.3">
+      Curated SaaS Platforms &amp; Open-Source Multi-Agent Orchestration Frameworks
+    </text>
+  </g>
+
+  <!-- Decorative Foreground Pills (Bottom) -->
+  <g transform="translate(600, 232)" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">
+    <rect x="-250" y="-15" width="140" height="28" rx="14" fill="#1e293b" stroke="#6366f1" stroke-width="1" />
+    <text x="-180" y="4" fill="#a5b4fc">Multi-Agent Systems</text>
+
+    <rect x="-90" y="-15" width="180" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="0" y="4" fill="#7dd3fc">Enterprise LLMOps &amp; RAG</text>
+
+    <rect x="110" y="-15" width="140" height="28" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+    <text x="180" y="4" fill="#6ee7b7">Open-Source First</text>
+  </g>
+</svg>
