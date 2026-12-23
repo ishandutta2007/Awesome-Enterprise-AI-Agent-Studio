@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-AI-Agent-Studio/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-AI-Agent-Studio?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-AI-Agent-Studio/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-AI-Agent-Studio?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -45,9 +45,9 @@ The sector is **moderately fragmented** rather than winner-take-all: hyperscaler
 
 ## 🛠️ Open-Source Platforms & Frameworks
 
-*Self-hostable, open-source alternatives for building, orchestrating, and observing enterprise AI agents—sorted descending by GitHub stars.*
+*Self-hostable, open-source alternatives for building, orchestrating, and observing enterprise AI agents—sorted descending by GitHub_Stars.*
 
-| Project | Stars | License | Category | Key Features |
+| Project | GitHub_Stars | License | Category | Key Features |
 | :--- | :--- | :--- | :--- | :--- |
 | **[n8n](https://github.com/n8n-io/n8n)** | [![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) | Fair-Code (Sustainable Use) | Workflow & AI Agent Automation | 400+ integrations, native AI agent nodes, LangChain support, self-hostable visual automation. |
 | **[Dify](https://github.com/langgenius/dify)** | [![Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers) | Apache-2.0 | Visual Agent & LLMOps Studio | Full-featured visual workflow builder, RAG pipeline, agentic tool calling, model management, and observability. |
